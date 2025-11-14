@@ -35,7 +35,7 @@ export const content = {
         es: "Barcelona",
       },
       description: {
-        en: "The cosmopolitan capital of Spain’s Catalonia region, is known for its art and architecture.",
+        en: "The cosmopolitan capital of Spain���s Catalonia region, is known for its art and architecture.",
         es: "La capital cosmopolita de la región de Cataluña en España, es conocida por su arte y arquitectura.",
       },
       image: "https://images.unsplash.com/photo-1523531294919-427425db6e5a?q=80&w=2070&auto=format&fit=crop",
@@ -168,7 +168,7 @@ export const content = {
           items: [
             {
               name: { en: "La Carbonería", es: "La Carbonería" },
-              description: { en: "A legendary, rustic bar offering free, authentic flamenco shows every night with affordable drinks.", es: "Un bar legendario y rústico que ofrece espect��culos de flamenco auténticos y gratuitos todas las noches con bebidas asequibles." },
+              description: { en: "A legendary, rustic bar offering free, authentic flamenco shows every night with affordable drinks.", es: "Un bar legendario y rústico que ofrece espectáculos de flamenco auténticos y gratuitos todas las noches con bebidas asequibles." },
               image: "https://images.unsplash.com/photo-1598813822002-0f0785856127?q=80&w=1887&auto=format&fit=crop",
             },
           ],
