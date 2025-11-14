@@ -1,6 +1,6 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowLeft, Utensils, GlassWater, Landmark, Map } from 'lucide-react';
 import { useLanguageStore } from '@/hooks/useLanguageStore';
 import { content } from '@/data/content';
@@ -19,8 +19,14 @@ export function CityPage() {
   const { cityName } = useParams<{ cityName: string }>();
   const language = useLanguageStore((state) => state.language);
   const city = content.cities.find((c) => c.id === cityName);
+  const heroRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  });
+  const backgroundY = useTransform(scrollYProgress, [0, 1], ['0%', '50%']);
   if (!city) {
-    return <Navigate to="/" replace />;
+    return <Navigate to="/404" replace />;
   }
   const tabCategories = Object.keys(city.details) as (keyof typeof city.details)[];
   return (
@@ -28,9 +34,14 @@ export function CityPage() {
       <AppHeader />
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="relative h-96 md:h-[500px] text-white">
+        <section ref={heroRef} className="relative h-96 md:h-[500px] text-white overflow-hidden">
           <div className="absolute inset-0 bg-black/50 z-10" />
-          <img src={city.image} alt={city.name[language]} className="absolute inset-0 w-full h-full object-cover" />
+          <motion.img
+            src={city.image}
+            alt={city.name[language]}
+            className="absolute inset-0 w-full h-full object-cover"
+            style={{ y: backgroundY }}
+          />
           <div className="relative z-20 flex flex-col items-center justify-center h-full text-center px-4">
             <motion.h1
               initial={{ opacity: 0, y: 20 }}

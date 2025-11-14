@@ -1,6 +1,6 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, Variants } from 'framer-motion';
+import { motion, Variants, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { useLanguageStore } from '@/hooks/useLanguageStore';
 import { content } from '@/data/content';
@@ -30,19 +30,39 @@ const itemVariants: Variants = {
 };
 export function HomePage() {
   const language = useLanguageStore((state) => state.language);
+  const heroRef = useRef<HTMLElement>(null);
+  const citiesRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  });
+  const backgroundY = useTransform(scrollYProgress, [0, 1], ['0%', '50%']);
+  const handleCtaClick = () => {
+    citiesRef.current?.scrollIntoView({ behavior: 'smooth' });
+  };
   return (
     <div className="flex flex-col min-h-screen bg-background">
       <AppHeader />
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="relative overflow-hidden bg-brand-secondary text-white py-20 md:py-32">
-          <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/az-subtle.png')]"></div>
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <section ref={heroRef} className="relative h-[60vh] md:h-[80vh] overflow-hidden bg-brand-secondary text-white">
+          <motion.div
+            className="absolute inset-0 z-0"
+            style={{
+              backgroundImage: `url(https://images.unsplash.com/photo-1539037116277-4db20889f2d4?q=80&w=2070&auto=format&fit=crop)`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center',
+              y: backgroundY,
+            }}
+          />
+          <div className="absolute inset-0 bg-black/50 z-10" />
+          <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/az-subtle.png')] z-10"></div>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-20 flex flex-col items-center justify-center h-full">
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: 'easeOut' }}
-              className="text-5xl md:text-7xl font-display text-brand-accent mb-4"
+              className="text-5xl md:text-7xl font-display text-brand-accent mb-4 drop-shadow-lg"
             >
               {content.home.hero.title[language]}
             </motion.h1>
@@ -50,7 +70,7 @@ export function HomePage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2, ease: 'easeOut' }}
-              className="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-white/80"
+              className="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-white/90 drop-shadow-md"
             >
               {content.home.hero.subtitle[language]}
             </motion.p>
@@ -60,7 +80,11 @@ export function HomePage() {
               transition={{ duration: 0.5, delay: 0.4, ease: 'backOut' }}
               className="mt-10"
             >
-              <Button size="lg" className="bg-brand-primary hover:bg-orange-600 text-white font-bold text-lg px-8 py-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+              <Button
+                size="lg"
+                onClick={handleCtaClick}
+                className="bg-brand-primary hover:bg-orange-600 text-white font-bold text-lg px-8 py-6 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg"
+              >
                 {content.home.hero.cta[language]}
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
@@ -68,7 +92,7 @@ export function HomePage() {
           </div>
         </section>
         {/* Cities Grid Section */}
-        <section className="py-16 md:py-24 bg-gray-50">
+        <section ref={citiesRef} className="py-16 md:py-24 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.h2
               initial={{ opacity: 0, y: 20 }}

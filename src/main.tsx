@@ -12,6 +12,7 @@ import { RouteErrorBoundary } from '@/components/RouteErrorBoundary';
 import '@/index.css'
 import { HomePage } from '@/pages/HomePage'
 import { CityPage } from '@/pages/CityPage';
+import { NotFoundPage } from '@/pages/NotFoundPage';
 const router = createBrowserRouter([
   {
     path: "/",
@@ -23,6 +24,10 @@ const router = createBrowserRouter([
     element: <CityPage />,
     errorElement: <RouteErrorBoundary />,
   },
+  {
+    path: "*",
+    element: <NotFoundPage />,
+  }
 ]);
 // Do not touch this code
 createRoot(document.getElementById('root')!).render(

@@ -12,10 +12,10 @@ export function AppFooter() {
             {content.footer.credits[language]}
           </p>
           <div className="flex items-center space-x-4">
-            <a href="#" className="text-white/80 hover:text-white transition-colors duration-300">
+            <a href="https://twitter.com/cloudflare" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors duration-300">
               <Twitter size={20} />
             </a>
-            <a href="#" className="text-white/80 hover:text-white transition-colors duration-300">
+            <a href="https://github.com/cloudflare" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors duration-300">
               <Github size={20} />
             </a>
           </div>

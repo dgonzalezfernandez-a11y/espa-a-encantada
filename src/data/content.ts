@@ -168,7 +168,7 @@ export const content = {
           items: [
             {
               name: { en: "La Carbonería", es: "La Carbonería" },
-              description: { en: "A legendary, rustic bar offering free, authentic flamenco shows every night with affordable drinks.", es: "Un bar legendario y rústico que ofrece espectáculos de flamenco auténticos y gratuitos todas las noches con bebidas asequibles." },
+              description: { en: "A legendary, rustic bar offering free, authentic flamenco shows every night with affordable drinks.", es: "Un bar legendario y rústico que ofrece espect��culos de flamenco auténticos y gratuitos todas las noches con bebidas asequibles." },
               image: "https://images.unsplash.com/photo-1598813822002-0f0785856127?q=80&w=1887&auto=format&fit=crop",
             },
           ],
@@ -190,6 +190,108 @@ export const content = {
               name: { en: "Alcázar Guided Tour", es: "Visita Guiada al Alcázar" },
               description: { en: "Explore the stunning Mudéjar architecture and lush gardens of this royal palace, a UNESCO World Heritage site.", es: "Explora la impresionante arquitectura mudéjar y los exuberantes jardines de este palacio real, declarado Patrimonio de la Humanidad por la UNESCO." },
               image: "https://images.unsplash.com/photo-1622822279732-a2027d6d2562?q=80&w=1887&auto=format&fit=crop",
+            },
+          ],
+        },
+      },
+    },
+    {
+      id: "valencia",
+      name: { en: "Valencia", es: "Valencia" },
+      description: {
+        en: "The port city of Valencia lies on Spain’s southeastern coast, where the Turia River meets the Mediterranean Sea.",
+        es: "La ciudad portuaria de Valencia se encuentra en la costa sureste de España, donde el río Turia se encuentra con el mar Mediterráneo.",
+      },
+      image: "https://images.unsplash.com/photo-1549342902-e88741160b13?q=80&w=2070&auto=format&fit=crop",
+      details: {
+        eat: {
+          title: { en: "Eat", es: "Comer" },
+          items: [
+            {
+              name: { en: "Central Market", es: "Mercado Central" },
+              description: { en: "One of Europe's oldest markets, a treasure trove of fresh produce, seafood, and traditional Valencian products.", es: "Uno de los mercados más antiguos de Europa, un tesoro de productos frescos, mariscos y productos tradicionales valencianos." },
+              image: "https://images.unsplash.com/photo-1588971934999-3c134a8e4a3e?q=80&w=1974&auto=format&fit=crop",
+            },
+          ],
+        },
+        drink: {
+          title: { en: "Drink", es: "Beber" },
+          items: [
+            {
+              name: { en: "Horchatería Santa Catalina", es: "Horchatería Santa Catalina" },
+              description: { en: "A historic spot to try the traditional 'horchata de chufa', a refreshing drink made from tiger nuts.", es: "Un lugar histórico para probar la tradicional 'horchata de chufa', una bebida refrescante hecha de chufas." },
+              image: "https://images.unsplash.com/photo-1625937326432-271382900b4a?q=80&w=1887&auto=format&fit=crop",
+            },
+          ],
+        },
+        visit: {
+          title: { en: "Visit", es: "Visitar" },
+          items: [
+            {
+              name: { en: "City of Arts and Sciences", es: "Ciudad de las Artes y las Ciencias" },
+              description: { en: "A stunning futuristic complex of museums, cinemas, and theaters designed by Santiago Calatrava.", es: "Un impresionante complejo futurista de museos, cines y teatros diseñado por Santiago Calatrava." },
+              image: "https://images.unsplash.com/photo-1534423861384-15595f1c55d5?q=80&w=2070&auto=format&fit=crop",
+            },
+          ],
+        },
+        tours: {
+          title: { en: "Tours", es: "Tours" },
+          items: [
+            {
+              name: { en: "Old Town Bike Tour", es: "Tour en Bici por el Casco Antiguo" },
+              description: { en: "Discover Valencia's historic center, including the Cathedral and the Silk Exchange, on a guided bike tour.", es: "Descubre el centro histórico de Valencia, incluyendo la Catedral y la Lonja de la Seda, en un tour guiado en bicicleta." },
+              image: "https://images.unsplash.com/photo-1593814681462-e6224a7a2267?q=80&w=1887&auto=format&fit=crop",
+            },
+          ],
+        },
+      },
+    },
+    {
+      id: "granada",
+      name: { en: "Granada", es: "Granada" },
+      description: {
+        en: "A city in southern Spain’s Andalusia region, in the foothills of the Sierra Nevada mountains.",
+        es: "Una ciudad en la región de Andalucía, en el sur de España, en las estribaciones de las montañas de Sierra Nevada.",
+      },
+      image: "https://images.unsplash.com/photo-1583953427723-01c3913c4f83?q=80&w=2070&auto=format&fit=crop",
+      details: {
+        eat: {
+          title: { en: "Eat", es: "Comer" },
+          items: [
+            {
+              name: { en: "Bodegas Castañeda", es: "Bodegas Castañeda" },
+              description: { en: "A classic, bustling tapas bar known for its generous free tapas with every drink and its traditional atmosphere.", es: "Un bar de tapas clásico y bullicioso conocido por sus generosas tapas gratis con cada bebida y su ambiente tradicional." },
+              image: "https://images.unsplash.com/photo-1541542919328-65551f4a1b03?q=80&w=1887&auto=format&fit=crop",
+            },
+          ],
+        },
+        drink: {
+          title: { en: "Drink", es: "Beber" },
+          items: [
+            {
+              name: { en: "Mirador de San Nicolás", es: "Mirador de San Nicolás" },
+              description: { en: "Enjoy a drink at a nearby bar and watch the sunset over the Alhambra from this iconic viewpoint.", es: "Disfruta de una copa en un bar cercano y contempla la puesta de sol sobre la Alhambra desde este icónico mirador." },
+              image: "https://images.unsplash.com/photo-1579282240050-824710355a1f?q=80&w=1974&auto=format&fit=crop",
+            },
+          ],
+        },
+        visit: {
+          title: { en: "Visit", es: "Visitar" },
+          items: [
+            {
+              name: { en: "Alhambra Palace", es: "Palacio de la Alhambra" },
+              description: { en: "A breathtaking palace and fortress complex of the Moorish rulers, a masterpiece of Islamic architecture.", es: "Un impresionante complejo de palacio y fortaleza de los gobernantes moros, una obra maestra de la arquitectura islámica." },
+              image: "https://images.unsplash.com/photo-1566240344534-46f2a4bab6a2?q=80&w=1964&auto=format&fit=crop",
+            },
+          ],
+        },
+        tours: {
+          title: { en: "Tours", es: "Tours" },
+          items: [
+            {
+              name: { en: "Albaicín & Sacromonte Tour", es: "Tour por el Albaicín y Sacromonte" },
+              description: { en: "Wander through the ancient Arab quarter and the traditional gypsy caves, discovering Granada's soul.", es: "Pasea por el antiguo barrio árabe y las tradicionales cuevas gitanas, descubriendo el alma de Granada." },
+              image: "https://images.unsplash.com/photo-1622376349348-50b55fe79549?q=80&w=1887&auto=format&fit=crop",
             },
           ],
         },
