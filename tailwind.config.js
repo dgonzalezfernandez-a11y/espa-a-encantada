@@ -14,7 +14,7 @@ export default {
   				'sans-serif'
   			],
   			display: [
-  				'Cal Sans',
+          '"Fredericka the Great"',
   				'Inter',
   				'system-ui',
   				'sans-serif'
@@ -91,6 +91,9 @@ export default {
   			sm: 'calc(var(--radius) - 4px)'
   		},
   		colors: {
+        'brand-primary': 'rgb(236, 105, 59)', // terracotta
+        'brand-secondary': 'rgb(27, 42, 71)', // deep blue
+        'brand-accent': 'rgb(255, 199, 44)', // sunny yellow
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			muted: {
