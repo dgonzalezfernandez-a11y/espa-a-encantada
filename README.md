@@ -2,7 +2,7 @@
 
 An enchanting, illustrative web guide to the top tourist cities in Spain, showcasing the best places to eat, drink, and visit.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/dgonzalezfernandez-a11y/espa-a-encantada)
 
 ## About The Project
 
@@ -99,7 +99,7 @@ This project is configured for seamless deployment to Cloudflare Pages.
 
 Alternatively, you can deploy directly from your GitHub repository.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/dgonzalezfernandez-a11y/espa-a-encantada)
 
 Click the button above to deploy this repository to Cloudflare Pages. You will be prompted to connect your GitHub account and configure the project.
 
