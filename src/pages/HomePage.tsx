@@ -49,7 +49,7 @@ export function HomePage() {
           <motion.div
             className="absolute inset-0 z-0"
             style={{
-              backgroundImage: `url(https://images.unsplash.com/photo-1539037116277-4db20889f2d4?q=80&w=2070&auto=format&fit=crop)`,
+              backgroundImage: `url(https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80)`,
               backgroundSize: 'cover',
               backgroundPosition: 'center',
               y: backgroundY,
